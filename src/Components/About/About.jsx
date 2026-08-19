@@ -1,5 +1,5 @@
 import React from "react";
-import AboutImg from "../../assets/7358653-removebg-preview.png";
+import AboutImg from "../../assets/pic5.png";
 import { IoArrowForward } from "react-icons/io5";
 const About = () => {
   return (
@@ -10,7 +10,7 @@ const About = () => {
       <div>
         <h2 className="text-2xl md:text-4xl font-bold">About</h2>
         <div className="md:flex flex-wrap flex-col md:flex-row items-center">
-          <img className="md:h-80" src={AboutImg} alt="About img" />
+          <img className="md:h-96 md:mb-10" src={AboutImg} alt="About img" />
 
           <ul>
             <div className="flex gap-3 py-4">
@@ -21,11 +21,8 @@ const About = () => {
                   Frontend developer
                 </h1>
                 <p className="text-sm md:text-md leading-tight">
-                  Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                  Maiores explicabo deserunt asperiores quasi, vitae blanditiis
-                  perferendis quos consectetur ea harum! Libero aut qui
-                  similique recusandae provident consectetur sed itaque alias
-                  sint ipsa?
+               I build responsive, fast websites that look great on every device. I work with React, Next.js,
+               Tailwind CSS and Bootstrap to turn designs into real interactive web pages.
                 </p>
               </span>
             </div>
@@ -37,8 +34,8 @@ const About = () => {
                   Database developer
                 </h1>
                 <p className="text-sm md:text-md leading-tight">
-                  Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                  Maiores
+                 I design and manage databases using MySQL and MongoDB. I focus on clean data structure, fast queries and 
+                 keeping data secure.
                 </p>
               </span>
             </div>
@@ -50,9 +47,7 @@ const About = () => {
                   Backend developer
                 </h1>
                 <p className="text-sm md:text-md leading-tight">
-                  Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                  Maiores explicabo deserunt asperiores quasi, vitae blanditiis
-                  perferendis
+                  I build APIs with Node.js and Express to connect everything together.
                 </p>
               </span>
             </div>

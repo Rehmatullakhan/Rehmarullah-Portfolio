@@ -1,11 +1,16 @@
 import React, { useState } from "react";
+import logo from "../../assets/logo.jpg";
 import { RiCloseLine, RiMenu2Line } from "@remixicon/react";
 const Navbar = () => {
   const [menu, openMenu] = useState(false);
   const [showMenu, setShowmenu] = useState(true);
   return (
     <nav className="flex flex-wrap justify-between md:items-center text-white px-10 pt-6 md:px-20">
-      <span className="text-xl font-bold tracking-wide">Portfolio</span>
+      <div className="flex justify-center items-center ">
+        <img className="w-10 h-10 rounded-full bg-blue-600 p-1 flex items-center justify-center" src={logo}/>
+        <span className="text-xl font-bold tracking-wide">Rehmatullah</span>
+      </div>
+      
 
       <ul
         className={`${
