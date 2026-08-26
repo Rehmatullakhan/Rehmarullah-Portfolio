@@ -4,27 +4,41 @@ import TextChange from "../TextChange";
 
 const Home = () => {
 
-const scrollToFooter= () =>{
- document.getElementById('Footer').scrollIntoView({behavior:'smooth'});
-};
+  const scrollToFooter = () => {
+    document.getElementById('Footer').scrollIntoView({ behavior: 'smooth' });
+  };
 
   return (
-    <div className="text-white flex w-full justify-between items-start p-10 md:p-20">
-      <div className="md:w-2/4 md:pt-10 ">
-        <h1 className="text-xl md:text-6xl font-bold flex leading-normal tracking-tighter">
+    <section className="text-white flex flex-col md:flex-row w-full justify-between items-center gap-10 p-6 md:p-20 min-h-[90vh] bg-[#0f172a]">
+
+      {/* Text Content - Mobile pe ye upar aayega */}
+      <div className="md:w-1/2 text-center md:text-left">
+        <h1 className="text-3xl sm:text-4xl md:text-6xl font-bold leading-tight tracking-tight whitespace-nowrap md:whitespace-normal">
           <TextChange />
         </h1>
-        <p className="text-sm md:text-2xl tracking-tight ">
-        I build websites for the web
+        <p className="text-base sm:text-lg md:text-2xl tracking-tight mt-3 text-gray-300">
+          I build websites for the web
         </p>
-        <button onClick={scrollToFooter} className="mt-5 md:md-10 text-white py02 px-3 text-sm md:text-lg md:py-2 md:px-4 hover:opacity-85 duration-300 hover:scale-105 font-semibold rounded-3xl bg-[#465697]">
+        <button
+          onClick={scrollToFooter}
+          className="mt-6 text-white py-2 px-5 text-sm md:text-lg md:py-3 md:px-6 hover:opacity-85 duration-300 hover:scale-105 font-semibold rounded-3xl bg-[#465697] shadow-lg shadow-[#465697]/30"
+        >
           Contact Me
         </button>
       </div>
-      <div className=" mr-48  rounded-full bg-[#171d32]   ">
-        <img className="bg-[#171d32]   w-[330px] h-[500px]" src={avatarImg} alt="" />
+
+      {/* Image Content - Mobile pe ye neeche aayega */}
+      <div className="md:w-1/2 flex justify-center items-center">
+        <div className="rounded-full bg-[#171d32] p-4  md:p-8">
+          <img
+            className="w-60 h-60 sm:w-72 sm:h-72 md:w-[380px] md:h-[380px] object-contain rounded-full"
+            src={avatarImg}
+            alt="Rehmatullah - Web Developer"
+          />
+        </div>
       </div>
-    </div>
+
+    </section>
   );
 };
 
